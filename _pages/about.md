@@ -73,8 +73,8 @@ Peng's research mainly focuses on using graph theory, combinatorial optimization
 - **Youth Editor**: Journal on Communications (Chinese), Space-Integrated-Ground Information Networks (Chinese);
 - **TPC Co-chair**: ICC 2026 workshop WS19;
 - **Guest Editor**: MDPI Electronics, MDPI Network;
-- TPC Member: IEEE VTC' 25, VTC'26, GLOBECOM'26;
-- Conference Reviewer: IEEE ICNP, ICC, WCNC;
+- TPC Member: IEEE VTC' 25, VTC'26, GLOBECOM'26, ICC'27;
+- Conference Reviewer: IEEE INFOCOM, ICNP, ICC, WCNC;
 - Journal Reviewer: IEEE TMC, TWC, TNSE, TNSM, TVT, TCCN, OJ-COMS, TITS, IoTJ, ComMag, Wireless ComMag, Network, Computer Networks, Ad hoc Networks, Transportation Research Part C;
 
 ## Honors & Awards:
