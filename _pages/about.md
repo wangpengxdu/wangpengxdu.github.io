@@ -75,7 +75,7 @@ Peng's research mainly focuses on using graph theory, combinatorial optimization
 - **Guest Editor**: MDPI Electronics, MDPI Network;
 - TPC Member: IEEE VTC' 25, VTC'26, GLOBECOM'26, ICC'27;
 - Conference Reviewer: IEEE INFOCOM, ICNP, ICC, WCNC;
-- Journal Reviewer: IEEE TMC, TWC, TNSE, TNSM, TVT, TCCN, OJ-COMS, TITS, IoTJ, ComMag, Wireless ComMag, Network, Computer Networks, Ad hoc Networks, Transportation Research Part C;
+- Journal Reviewer: IEEE TMC, TWC, TNSE, TNSM, TVT, TCCN, OJ-COMS, TITS, IoTJ, ComMag, Wireless ComMag, Network, Computer Networks, Ad hoc Networks, Transportation Research Part E;
 
 ## Honors & Awards:
 
