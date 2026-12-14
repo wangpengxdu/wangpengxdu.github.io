@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Peng is currently a postdoc at Singapore University of Technology and Design, working with Prof. [Binbin Chen](https://www.sutd.edu.sg/profile/chen-binbin/). He received his Ph.D degree in Xidian University (2018.9 ~ 2023.6), where he obtained his bachelor degree in Telecommunications Engineering (2013.8 ~ 2017.6). During his PhD, he spent one and a half year studying in Singapore University of Technology and Design working with Prof. Binbin Chen (2021.5 ~ 2022.11).  He is interested in routing and scheduling algorithms design for networks including the Non-Terrestrial Networks (NTN), Time-Sensitive Networks (TSN) and Computing-Power Networks (CPN).
+Peng is currently a postdoc at Singapore University of Technology and Design, working with Prof. [Binbin Chen](https://www.sutd.edu.sg/profile/chen-binbin/) and Prof. [Tony Quek](https://people.sutd.edu.sg/~tonyquek/). He received his Ph.D degree in Xidian University (2018.9 ~ 2023.6), where he obtained his bachelor degree in Telecommunications Engineering (2013.8 ~ 2017.6). During his PhD, he spent one and a half year studying in Singapore University of Technology and Design working with Prof. Binbin Chen (2021.5 ~ 2022.11).  He is interested in routing and scheduling algorithms design for networks including the Non-Terrestrial Networks (NTN), Time-Sensitive Networks (TSN) and Computing-Power Networks (CPN).
 
 
 ## Research Interests:
